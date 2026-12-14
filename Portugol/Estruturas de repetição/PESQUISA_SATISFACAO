@@ -1,0 +1,26 @@
+algoritmo "Pesquisa_Satisfacao"
+var
+nota, avaliacoes: inteiro
+somaNota, media: real
+continuar: caractere
+
+Inicio
+avaliacoes <- 0
+somaNota <- 0
+
+repita
+escreva("Avalie o atendimento (nota de 1 a 5): ")
+leia(nota)
+
+somaNota <- somaNota + nota
+avaliacoes <- avaliacoes + 1
+
+escreva("Deseja registrar outro atendimento? (S/N): ")
+leia(continuar)
+ate (continuar = "N")
+
+media <- somaNota / avaliacoes
+
+escreval("Total de avaliações: ", avaliacoes)
+escreval("Média das notas: ", media)
+Fimalgoritmo
